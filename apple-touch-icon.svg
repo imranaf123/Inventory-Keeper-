@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 180">
+  <defs>
+    <linearGradient id="appleBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#667eea"/>
+      <stop offset="100%" style="stop-color:#764ba2"/>
+    </linearGradient>
+    <linearGradient id="appleSuccess" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#11998e"/>
+      <stop offset="100%" style="stop-color:#38ef7d"/>
+    </linearGradient>
+    <linearGradient id="appleShine" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#ffffff;stop-opacity:0.25"/>
+      <stop offset="50%" style="stop-color:#ffffff;stop-opacity:0"/>
+    </linearGradient>
+  </defs>
+  
+  <!-- Background (Apple will round corners automatically) -->
+  <rect width="180" height="180" fill="url(#appleBg)"/>
+  <rect width="180" height="180" fill="url(#appleShine)"/>
+  
+  <!-- Clipboard icon -->
+  <g transform="translate(30, 26)">
+    <!-- Document -->
+    <rect x="15" y="18" width="90" height="105" rx="10" fill="white" opacity="0.95"/>
+    
+    <!-- Notch -->
+    <rect x="41" y="10" width="38" height="17" rx="4" fill="white"/>
+    <rect x="47" y="14" width="26" height="9" rx="3" fill="url(#appleBg)" opacity="0.5"/>
+    
+    <!-- Lines -->
+    <rect x="27" y="42" width="60" height="6" rx="3" fill="url(#appleBg)"/>
+    <rect x="27" y="56" width="68" height="4" rx="2" fill="#e2e8f0"/>
+    <rect x="27" y="68" width="52" height="4" rx="2" fill="#e2e8f0"/>
+    <rect x="27" y="80" width="62" height="4" rx="2" fill="#e2e8f0"/>
+    <rect x="27" y="92" width="45" height="4" rx="2" fill="#e2e8f0"/>
+    
+    <!-- Success checkmark -->
+    <circle cx="90" cy="105" r="22" fill="url(#appleSuccess)"/>
+    <path d="M80 105 L87 112 L102 97" stroke="white" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  </g>
+</svg>
